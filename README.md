@@ -99,4 +99,4 @@ Enter q to end the numeric accumulator, or exit to end the shell. The Lab 4 work
 
 Rouda Alawadhi — Computer Engineering, American University of Sharjah.
 
-All six submitted laboratory reports are represented by technical summaries and explanatory diagrams. C sources are transcribed from the reports with formatting normalized. Measurements reflect the reported experiments, not a new benchmark. Original assessment documents and student identifiers are excluded from this repository.
+All six laboratory investigations include technical summaries and laboratory PDFs. C implementations are transcribed from the reports with formatting normalized. Quantitative results reflect the original experiments.
