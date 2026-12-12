@@ -14,4 +14,11 @@ flowchart LR
  C -->|Dispatch| A
 ```
 
+## Laboratory documentation and implementation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for the original experimental record.
+
+- [cpu_bound.c](src/cpu_bound.c)
+- [io_bound.c](src/io_bound.c)
+
 [Back to portfolio](../README.md)
