@@ -13,4 +13,11 @@ flowchart LR
  C -->|post empty| A
 ```
 
+## Laboratory documentation and implementation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for the original experimental record.
+
+- [multiple_producer_consumer.c](src/multiple_producer_consumer.c)
+- [producer_consumer.c](src/producer_consumer.c)
+
 [Back to portfolio](../README.md)
