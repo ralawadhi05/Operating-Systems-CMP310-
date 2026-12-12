@@ -13,4 +13,10 @@ flowchart LR
  M --> C[Product thread: 3s]
 ```
 
+## Laboratory documentation and implementation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for the original experimental record.
+
+- [homework.c](src/homework.c)
+
 [Back to portfolio](../README.md)
