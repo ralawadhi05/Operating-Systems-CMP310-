@@ -13,4 +13,10 @@ flowchart LR
  D --> E[Kernel services]
 ```
 
+## Laboratory documentation and implementation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for the original experimental record.
+
+
+
 [Back to portfolio](../README.md)
