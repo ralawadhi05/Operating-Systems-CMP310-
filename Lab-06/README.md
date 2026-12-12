@@ -14,4 +14,10 @@ flowchart LR
  D --> E[Disk extents]
 ```
 
+## Laboratory documentation and implementation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for the original experimental record.
+
+
+
 [Back to portfolio](../README.md)
