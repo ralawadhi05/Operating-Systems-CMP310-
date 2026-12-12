@@ -17,4 +17,10 @@ flowchart TD
  F --> A
 ```
 
+## Laboratory documentation and implementation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for the original experimental record.
+
+- [shell.c](src/shell.c)
+
 [Back to portfolio](../README.md)
